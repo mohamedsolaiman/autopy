@@ -1,0 +1,52 @@
+# AutoPy - Python Automation Toolkit
+# Dependencies for all scripts
+
+# System monitoring
+psutil>=5.9.0
+
+# PDF tools
+PyPDF2>=3.0.0
+reportlab>=4.0.0
+pyAesCrypt>=6.0.0
+fpdf2>=2.7.0
+
+# Web scraping & APIs
+requests>=2.31.0
+beautifulsoup4>=4.12.0
+
+# Data conversion
+pandas>=2.0.0
+openpyxl>=3.1.0
+xlwt>=1.3.0
+pyyaml>=6.0
+pdfkit>=1.0.0
+
+# Image processing
+Pillow>=10.0.0
+opencv-python>=4.8.0
+
+# CLI tools
+click>=8.1.0
+easygui>=0.98.3
+
+# URL shortening
+pyshorteners>=1.0.1
+
+# Encryption
+pycrypto>=2.6.1
+
+# Word cloud
+wordcloud>=1.9.0
+matplotlib>=3.7.0
+
+# Speed testing
+speedtest-cli>=2.1.3
+
+# Elevation for website blocker
+elevate>=0.1.0
+
+# QR code generation
+qrcode>=7.4.0
+
+# Document generation
+python-docx>=0.8.11
