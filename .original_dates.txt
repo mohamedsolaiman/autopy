@@ -1,0 +1,7 @@
+2025-09-10|add initial project structure
+2025-09-15|add file and folder automation scripts
+2025-09-22|add web scraping and download scripts
+2025-09-28|add system monitor and utility scripts
+2025-10-05|add pdf merger and api tools
+2025-10-12|refactor and add documentation
+2025-10-20|update readme and cleanup
